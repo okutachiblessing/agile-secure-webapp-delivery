@@ -1,0 +1,20 @@
+{
+  "name": "agile-secure-webapp-delivery",
+  "version": "1.0.0",
+  "description": "Agile project management delivery of a secure web application MVP",
+  "keywords": [
+    "agile",
+    "project-management",
+    "pmi-acp",
+    "scrum",
+    "team-leadership",
+    "security",
+    "web-application"
+  ],
+  "author": "Blessing Ele Agbonkpolor",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/okutachiblessing/agile-secure-webapp-delivery.git"
+  }
+}
